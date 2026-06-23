@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "name": "GUNA",
+    "role": "EMPLOYEE"
+  },
+  {
+    "id": 2,
+    "name": "SRT",
+    "role": "Developer"
+  },
+  {
+    "id": 3,
+    "name": "Ramesh",
+    "role": "Tester"
+  },
+  {
+    "id": 4,
+    "name": "Yaswanth",
+    "role": "Manager"
+  },
+  {
+    "id": 5,
+    "name": "Ramkumar",
+    "role": "Designer"
+  },
+  {
+    "id": 6,
+    "name": "Charan",
+    "role": "Developer"
+  },
+  {
+    "id": 7,
+    "name": "Vigu",
+    "role": "Tester"
+  },
+  {
+    "id": 8,
+    "name": "Dattu",
+    "role": "Manager"
+  },
+  {
+    "id": 9,
+    "name": "Vamsi",
+    "role": "Designer"
+  },
+  {
+    "id": 10,
+    "name": "Kalyan",
+    "role": "Developer"
+  },
+   {
+        "id": 11,
+        "name": "Suresh",
+        "role": "Tester"
+   },
+   {
+        "id": 12,
+        "name": "Ravi",
+        "role": "Manager"
+   }
+]
